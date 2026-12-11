@@ -1,0 +1,14 @@
+node_modules
+dist
+build
+coverage
+.git
+.vercel
+.aistudio
+.playwright-cli
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+src/game/*.test.ts
