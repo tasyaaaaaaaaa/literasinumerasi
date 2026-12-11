@@ -1,0 +1,6 @@
+{
+  "name": "TriLaga Numerasi",
+  "description": "Game interaktif literasi numerasi tiga babak untuk 3 pemain: Puzzle Adaptif, Teka-Teki Silang, dan Antariksa Numerasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
